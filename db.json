@@ -1,0 +1,26 @@
+{
+  "todo": [
+    {
+      "id": "2144e94e-39b0-411b-b8e2-4d602dea5eb3",
+      "Todo": "dfgdf",
+      "Discription": "dfgdfg"
+    },
+    {
+      "id": "5421a6a0-41ce-43be-9c3b-e35fab2d9bb7",
+      "Todo": "dfgdf",
+      "Discription": "dfgdfg"
+    },
+    {
+      "id": "cecf69af-eda9-410a-a5e5-4a17bf245387",
+      "Todo": "dfgdf",
+      "Discription": "dfgdfg"
+    }
+  ],
+  "register": [
+    {
+      "id": "302b",
+      "username": "pintu",
+      "Password": "1234"
+    }
+  ]
+}
